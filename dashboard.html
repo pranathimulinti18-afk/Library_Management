@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>📚 Library Dashboard</h1>
+
+<div class="card">Total Books: {{ total_books or 0 }}</div>
+<div class="card">Borrowed: {{ borrowed or 0 }}</div>
+
+<h3>Add Book</h3>
+<form method="POST" action="/add_book">
+<input name="title" placeholder="Title" required>
+<input name="author" placeholder="Author" required>
+<button>Add</button>
+</form>
+
+<h3>Add Member</h3>
+<form method="POST" action="/add_member">
+<input name="name" placeholder="Member Name" required>
+<button>Add</button>
+</form>
+
+<h3>Issue Book</h3>
+<form method="POST" action="/issue">
+
+<select name="book_id" required>
+{% if books %}
+    {% for b in books %}
+        <option value="{{ b[0] }}">{{ b[1] }}</option>
+    {% endfor %}
+{% else %}
+    <option disabled>No books</option>
+{% endif %}
+</select>
+
+<select name="member_id" required>
+{% if members %}
+    {% for m in members %}
+        <option value="{{ m[0] }}">{{ m[1] }}</option>
+    {% endfor %}
+{% else %}
+    <option disabled>No members</option>
+{% endif %}
+</select>
+
+<button>Issue</button>
+</form>
+
+<h3>Issued Books</h3>
+<table>
+<tr>
+<th>ID</th><th>Book</th><th>Member</th><th>Due</th><th>Status</th><th>Action</th>
+</tr>
+
+{% if issued %}
+    {% for i in issued %}
+    <tr>
+        <td>{{ i[0] }}</td>
+        <td>{{ i[1] or "N/A" }}</td>
+        <td>{{ i[2] or "N/A" }}</td>
+        <td>{{ i[4] or "-" }}</td>
+        <td>{{ i[5] or "-" }}</td>
+        <td>
+            {% if i[5] == 'Borrowed' %}
+                <a href="/return/{{ i[0] }}">Return</a>
+            {% else %}
+                -
+            {% endif %}
+        </td>
+    </tr>
+    {% endfor %}
+{% else %}
+<tr><td colspan="6">No records</td></tr>
+{% endif %}
+
+</table>
+
+<br>
+<a href="/report">📊 Overdue Report</a> |
+<a href="/logout">Logout</a>
+
+</body>
+</html>

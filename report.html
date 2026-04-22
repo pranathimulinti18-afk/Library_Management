@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h2>Overdue Books</h2>
+
+<table>
+<tr><th>Book</th><th>Member</th><th>Days Late</th><th>Fine</th></tr>
+
+{% for r in overdue %}
+<tr class="overdue">
+<td>{{r[0][1]}}</td>
+<td>{{r[0][2]}}</td>
+<td>{{r[1]}}</td>
+<td>₹{{r[2]}}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+<a href="/dashboard">Back</a>
+
+</body>
+</html>

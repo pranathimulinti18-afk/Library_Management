@@ -1,0 +1,22 @@
+<h3>Add Book</h3>
+<form method="POST" action="/add_book">
+    Title: <input type="text" name="title">
+    Author: <input type="text" name="author">
+    <button>Add</button>
+</form>
+
+<h3>Add Member</h3>
+<form method="POST" action="/add_member">
+    Name: <input type="text" name="name">
+    <button>Add</button>
+</form>
+
+<h3>Issue Book</h3>
+<form method="POST" action="/issue">
+    Book ID: <input type="number" name="book_id">
+    Member ID: <input type="number" name="member_id">
+    <button>Issue</button>
+</form>
+
+<br>
+<a href="/overdue">View Overdue Books</a>
