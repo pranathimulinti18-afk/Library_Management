@@ -1,0 +1,60 @@
+[
+  {
+    "customerId": "CUST-0002",
+    "customerName": "Joe",
+    "customerPhone": "9449375564",
+    "customerEmail": "joe@gmail.com",
+    "cupboards": 2,
+    "shelves": 5,
+    "cupboardLength": 200,
+    "door": "glass",
+    "lock": "Traditional Key Lock",
+    "requestId": "REQ-1791396316036",
+    "createdAt": "2026-10-07T18:05:16.036Z",
+    "updatedAt": "2026-10-30T02:56:44.244Z",
+    "updateCount": 1
+  },
+  {
+    "customerId": "CUST-0003",
+    "customerName": "Jai",
+    "customerPhone": "9449375655",
+    "customerEmail": "jai@gmail.com",
+    "cupboards": 4,
+    "shelves": 4,
+    "cupboardLength": 240,
+    "door": "glass",
+    "lock": "Traditional Key Lock",
+    "requestId": "REQ-1791403408192",
+    "createdAt": "2026-10-07T20:03:28.192Z",
+    "updatedAt": "2026-10-30T02:58:53.897Z",
+    "updateCount": 1
+  },
+  {
+    "customerId": "CUST-0004",
+    "customerName": "Jhanvi",
+    "customerPhone": "9449375665",
+    "customerEmail": "jhanvi@gmail.com",
+    "cupboards": 2,
+    "shelves": 3,
+    "cupboardLength": 234,
+    "door": "lifting",
+    "lock": "Traditional Key Lock",
+    "requestId": "REQ-1791439116614",
+    "createdAt": "2026-10-08T05:58:36.614Z"
+  },
+  {
+    "customerId": "CUST-0005",
+    "customerName": "MIA",
+    "customerPhone": "8008048654",
+    "customerEmail": "mia@gmail.com",
+    "cupboards": 3,
+    "shelves": 4,
+    "cupboardLength": 179,
+    "door": "lifting",
+    "lock": "Traditional Key Lock",
+    "requestId": "REQ-1793329413372",
+    "createdAt": "2026-10-30T03:03:33.372Z",
+    "updatedAt": "2026-10-30T03:03:53.259Z",
+    "updateCount": 1
+  }
+]
